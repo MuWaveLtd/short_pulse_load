@@ -1,0 +1,19 @@
+frequency 28 GHz -> wavelength 10.7069 mm in wave #1; lens units: Millimeters
+waist 31.500 mm, Rayleigh range (source Position) 291.14 mm
+launched beam: waist 31.50 mm (want 31.50); divergence 0.1082 rad (want 0.1082)
+batch 1: 100000 rays; peak wall bin (np.int64(6), np.int64(141)) has 67 hits (error ~12%)
+batch 2: 200000 rays; peak wall bin (np.int64(6), np.int64(141)) has 134 hits (error ~9%)
+
+rays used: 200000; input power used for source-weight normalization: 100000 W
+           bore: 2644552 hits; incident ray-weight sum 1322.276 kW
+          front: 962394 hits; incident ray-weight sum 481.197 kW
+           rear: 25198 hits; incident ray-weight sum 12.599 kW
+         mirror: 1204006 hits; incident ray-weight sum 602.003 kW
+            nib: 2322 hits; incident ray-weight sum 1.161 kW
+  returned_port: 198206 exits; weighted ray power 99.103 kW
+returned guide: 131066 exits; weighted ray power 65.533 kW
+rays reaching 128-segment cap: 1766; their weighted ray power sum: 0.883 kW
+Surface sums count each encounter independently; no surface coefficients or losses are applied.
+normalized per-hit records saved: 5036706; one unit of power_fraction is the full launch power
+peak single-interaction wall density: 12.169 W/cm2
+peak angle-averaged bore hit density: 51.397 W/cm2; angular max: 81.532 W/cm2

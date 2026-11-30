@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+# Large OpticStudio ray databases and detector archives
+*.ZRD
+*.zrd
+*.PAF
+*.paf
+*.ZDA
+*.zda
+geometric_raytrace_*.npz
+geometric_load_*.npz

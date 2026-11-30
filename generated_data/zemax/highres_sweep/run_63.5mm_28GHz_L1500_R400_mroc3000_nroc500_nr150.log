@@ -1,0 +1,20 @@
+*** FRU__delta_init(): Attempt to start when running!
+frequency 28 GHz -> wavelength 10.7069 mm in wave #1; lens units: Millimeters
+waist 20.003 mm, Rayleigh range (source Position) 117.40 mm
+launched beam: waist 20.00 mm (want 20.00); divergence 0.1704 rad (want 0.1704)
+batch 1: 100000 rays; peak wall bin (np.int64(186), np.int64(132)) has 60 hits (error ~13%)
+batch 2: 200000 rays; peak wall bin (np.int64(186), np.int64(132)) has 120 hits (error ~9%)
+
+rays used: 200000; input power used for source-weight normalization: 100000 W
+           bore: 2150172 hits; incident ray-weight sum 1075.086 kW
+          front: 814504 hits; incident ray-weight sum 407.252 kW
+           rear: 21530 hits; incident ray-weight sum 10.765 kW
+         mirror: 581074 hits; incident ray-weight sum 290.537 kW
+            nib: 406014 hits; incident ray-weight sum 203.007 kW
+  returned_port: 183192 exits; weighted ray power 91.596 kW
+returned guide: 78390 exits; weighted ray power 39.195 kW
+rays reaching 64-segment cap: 17330; their weighted ray power sum: 8.665 kW
+Surface sums count each encounter independently; no surface coefficients or losses are applied.
+normalized per-hit records saved: 4156486; one unit of power_fraction is the full launch power
+peak single-interaction wall density: 10.817 W/cm2
+peak angle-averaged bore hit density: 32.571 W/cm2; angular max: 54.086 W/cm2

@@ -1,0 +1,29 @@
+*** FRU__delta_init(): Attempt to start when running!
+frequency 28 GHz -> wavelength 10.7069 mm in wave #1; lens units: Millimeters
+waist 31.500 mm, Rayleigh range (source Position) 291.14 mm
+launched beam: waist 31.50 mm (want 31.50); divergence 0.1082 rad (want 0.1082)
+batch 1: 200000 rays; peak wall bin (np.int64(127), np.int64(115)) has 19 hits (error ~23%)
+batch 2: 400000 rays; peak wall bin (np.int64(127), np.int64(115)) has 38 hits (error ~16%)
+batch 3: 600000 rays; peak wall bin (np.int64(127), np.int64(115)) has 57 hits (error ~13%)
+batch 4: 800000 rays; peak wall bin (np.int64(127), np.int64(115)) has 76 hits (error ~11%)
+batch 5: 1000000 rays; peak wall bin (np.int64(127), np.int64(115)) has 95 hits (error ~10%)
+batch 6: 1200000 rays; peak wall bin (np.int64(127), np.int64(115)) has 114 hits (error ~9%)
+batch 7: 1400000 rays; peak wall bin (np.int64(127), np.int64(115)) has 133 hits (error ~9%)
+batch 8: 1600000 rays; peak wall bin (np.int64(127), np.int64(115)) has 152 hits (error ~8%)
+batch 9: 1800000 rays; peak wall bin (np.int64(127), np.int64(115)) has 171 hits (error ~8%)
+batch 10: 2000000 rays; peak wall bin (np.int64(127), np.int64(115)) has 190 hits (error ~7%)
+
+rays used: 2000000; input power used for source-weight normalization: 100000 W
+           bore: 3071340 hits; incident ray-weight sum 153.567 kW
+          front: 1039380 hits; incident ray-weight sum 51.969 kW
+           rear: 275130 hits; incident ray-weight sum 13.757 kW
+         mirror: 2744440 hits; incident ray-weight sum 137.222 kW
+            nib: 19810 hits; incident ray-weight sum 0.991 kW
+  returned_port: 1999960 exits; weighted ray power 99.998 kW
+returned guide: 1409000 exits; weighted ray power 70.450 kW
+rays reaching 128-segment cap: 40; their weighted ray power sum: 0.002 kW
+Surface sums count each encounter independently; no surface coefficients or losses are applied.
+normalized per-hit records saved: 9150060; one unit of power_fraction is the full launch power
+peak single-interaction wall density: 13.827 W/cm2
+peak angle-averaged bore hit density: 15.643 W/cm2; angular max: 23.884 W/cm2
+WARNING: peak wall bin not converged (error ~7%); raise --rays or --max-batches.

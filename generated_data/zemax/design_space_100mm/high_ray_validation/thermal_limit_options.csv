@@ -1,0 +1,5 @@
+option,flow_l_s,deltaT_c,heat_capacity_kw,temperature_limit_c,interpretation
+water deltaT 10 C,0.7,10.0,29.172219999999996,,Global calorimetric capacity; does not determine local peak temperature.
+water deltaT 20 C,0.7,20.0,58.34443999999999,,Global calorimetric capacity; does not determine local peak temperature.
+PTFE service-temperature screening assumption,,,,260.0,Verify grade/supplier limit; cannot convert to W/cm2 without wall and cooling thermal resistance.
+PTFE melting point (paper table),,,,327.0,"Material failure point, not an operating limit."

@@ -1,0 +1,450 @@
+Fixed guide=100 mm, frequency=28 GHz; 224 existing metrics, 133 initial ROC samples.
+Validation plan: 40 groups, 80 candidates x 3 repeats. Plans saved under /home/gabrielblackett/dummy_load/generated_data/zemax/design_space_100mm/adaptive_roc_search.
+Refinement round 1: 133 new ROC samples.
+  [1/133] D=250 L=1000 ROC=21000: 14.797 W/cm2
+  [2/133] D=250 L=1000 ROC=21000: 26.820 W/cm2
+  [3/133] D=400 L=1000 ROC=10500: 6.682 W/cm2
+  [4/133] D=400 L=1000 ROC=15000: 6.509 W/cm2
+  [5/133] D=400 L=1000 ROC=18000: 6.444 W/cm2
+  [6/133] D=400 L=1000 ROC=24000: 6.322 W/cm2
+  [7/133] D=400 L=1000 ROC=5500: 10.704 W/cm2
+  [8/133] D=400 L=1000 ROC=6750: 10.703 W/cm2
+  [9/133] D=600 L=1000 ROC=3250: 4.958 W/cm2
+  [10/133] D=600 L=1000 ROC=5000: 5.378 W/cm2
+  [11/133] D=600 L=1000 ROC=5000: 7.060 W/cm2
+  [12/133] D=600 L=1000 ROC=7500: 6.492 W/cm2
+  [13/133] D=600 L=1000 ROC=9000: 6.374 W/cm2
+  [14/133] D=600 L=1000 ROC=12000: 7.327 W/cm2
+  [15/133] D=800 L=1000 ROC=1125: 3.918 W/cm2
+  [16/133] D=800 L=1000 ROC=675: 3.852 W/cm2
+  [17/133] D=800 L=1000 ROC=600: 3.900 W/cm2
+  [18/133] D=800 L=1000 ROC=3250: 5.652 W/cm2
+  [19/133] D=800 L=1000 ROC=5000: 4.599 W/cm2
+  [20/133] D=250 L=1250 ROC=5000: 16.845 W/cm2
+  [21/133] D=250 L=1250 ROC=7500: 16.214 W/cm2
+  [22/133] D=250 L=1250 ROC=9000: 15.941 W/cm2
+  [23/133] D=250 L=1250 ROC=12000: 15.016 W/cm2
+  [24/133] D=250 L=1250 ROC=5000: 25.183 W/cm2
+  [25/133] D=250 L=1250 ROC=7500: 24.502 W/cm2
+  [26/133] D=250 L=1250 ROC=9000: 24.256 W/cm2
+  [27/133] D=250 L=1250 ROC=12000: 23.943 W/cm2
+  [28/133] D=400 L=1250 ROC=5000: 7.329 W/cm2
+  [29/133] D=400 L=1250 ROC=7500: 6.678 W/cm2
+  [30/133] D=400 L=1250 ROC=9000: 6.468 W/cm2
+  [31/133] D=400 L=1250 ROC=12000: 6.192 W/cm2
+  [32/133] D=400 L=1250 ROC=5000: 9.941 W/cm2
+  [33/133] D=400 L=1250 ROC=7500: 9.485 W/cm2
+  [34/133] D=400 L=1250 ROC=9000: 9.339 W/cm2
+  [35/133] D=400 L=1250 ROC=12000: 9.119 W/cm2
+  [36/133] D=600 L=1250 ROC=5000: 4.105 W/cm2
+  [37/133] D=600 L=1250 ROC=7500: 4.111 W/cm2
+  [38/133] D=600 L=1250 ROC=9000: 3.989 W/cm2
+  [39/133] D=600 L=1250 ROC=12000: 3.928 W/cm2
+  [40/133] D=600 L=1250 ROC=5000: 5.660 W/cm2
+  [41/133] D=600 L=1250 ROC=7500: 5.398 W/cm2
+  [42/133] D=600 L=1250 ROC=9000: 5.253 W/cm2
+  [43/133] D=600 L=1250 ROC=12000: 5.880 W/cm2
+  [44/133] D=800 L=1250 ROC=1125: 3.265 W/cm2
+  [45/133] D=800 L=1250 ROC=2000: 3.662 W/cm2
+  [46/133] D=800 L=1250 ROC=5000: 3.783 W/cm2
+  [47/133] D=800 L=1250 ROC=7500: 4.170 W/cm2
+  [48/133] D=800 L=1250 ROC=9000: 4.236 W/cm2
+  [49/133] D=800 L=1250 ROC=12000: 4.394 W/cm2
+  [50/133] D=250 L=1500 ROC=5000: 15.651 W/cm2
+  [51/133] D=250 L=1500 ROC=7500: 14.502 W/cm2
+  [52/133] D=250 L=1500 ROC=9000: 13.660 W/cm2
+  [53/133] D=250 L=1500 ROC=12000: 12.574 W/cm2
+  [54/133] D=250 L=1500 ROC=5000: 21.652 W/cm2
+  [55/133] D=250 L=1500 ROC=7500: 21.072 W/cm2
+  [56/133] D=250 L=1500 ROC=9000: 20.866 W/cm2
+  [57/133] D=250 L=1500 ROC=12000: 20.591 W/cm2
+  [58/133] D=400 L=1500 ROC=5000: 8.252 W/cm2
+  [59/133] D=400 L=1500 ROC=7500: 6.985 W/cm2
+  [60/133] D=400 L=1500 ROC=9000: 6.688 W/cm2
+  [61/133] D=400 L=1500 ROC=12000: 6.331 W/cm2
+  [62/133] D=400 L=1500 ROC=5000: 9.385 W/cm2
+  [63/133] D=400 L=1500 ROC=7500: 9.012 W/cm2
+  [64/133] D=400 L=1500 ROC=9000: 8.874 W/cm2
+  [65/133] D=400 L=1500 ROC=12000: 8.709 W/cm2
+  [66/133] D=600 L=1500 ROC=3250: 3.401 W/cm2
+  [67/133] D=600 L=1500 ROC=5000: 3.367 W/cm2
+  [68/133] D=600 L=1500 ROC=2000: 4.843 W/cm2
+  [69/133] D=600 L=1500 ROC=3250: 5.164 W/cm2
+  [70/133] D=800 L=1500 ROC=3250: 2.637 W/cm2
+  [71/133] D=800 L=1500 ROC=5000: 2.884 W/cm2
+  [72/133] D=800 L=1500 ROC=5000: 3.228 W/cm2
+  [73/133] D=800 L=1500 ROC=7500: 3.535 W/cm2
+  [74/133] D=800 L=1500 ROC=9000: 3.414 W/cm2
+  [75/133] D=800 L=1500 ROC=12000: 3.329 W/cm2
+  [76/133] D=250 L=1750 ROC=5000: 12.922 W/cm2
+  [77/133] D=250 L=1750 ROC=7500: 11.050 W/cm2
+  [78/133] D=250 L=1750 ROC=9000: 10.519 W/cm2
+  [79/133] D=250 L=1750 ROC=12000: 10.309 W/cm2
+  [80/133] D=250 L=1750 ROC=5000: 19.456 W/cm2
+  [81/133] D=250 L=1750 ROC=7500: 18.926 W/cm2
+  [82/133] D=250 L=1750 ROC=9000: 18.742 W/cm2
+  [83/133] D=250 L=1750 ROC=12000: 18.506 W/cm2
+  [84/133] D=400 L=1750 ROC=5000: 8.508 W/cm2
+  [85/133] D=400 L=1750 ROC=7500: 7.140 W/cm2
+  [86/133] D=400 L=1750 ROC=9000: 6.724 W/cm2
+  [87/133] D=400 L=1750 ROC=12000: 6.269 W/cm2
+  [88/133] D=400 L=1750 ROC=5000: 8.635 W/cm2
+  [89/133] D=400 L=1750 ROC=7500: 8.293 W/cm2
+  [90/133] D=400 L=1750 ROC=9000: 8.148 W/cm2
+  [91/133] D=400 L=1750 ROC=12000: 7.969 W/cm2
+  [92/133] D=600 L=1750 ROC=5000: 3.193 W/cm2
+  [93/133] D=600 L=1750 ROC=7500: 2.987 W/cm2
+  [94/133] D=600 L=1750 ROC=9000: 3.062 W/cm2
+  [95/133] D=600 L=1750 ROC=12000: 3.178 W/cm2
+  [96/133] D=600 L=1750 ROC=5000: 4.259 W/cm2
+  [97/133] D=600 L=1750 ROC=7500: 4.037 W/cm2
+  [98/133] D=600 L=1750 ROC=9000: 3.979 W/cm2
+  [99/133] D=600 L=1750 ROC=12000: 3.858 W/cm2
+  [100/133] D=800 L=1750 ROC=3250: 2.284 W/cm2
+  [101/133] D=800 L=1750 ROC=5000: 2.233 W/cm2
+  [102/133] D=800 L=1750 ROC=5000: 2.800 W/cm2
+  [103/133] D=800 L=1750 ROC=7500: 2.741 W/cm2
+  [104/133] D=800 L=1750 ROC=9000: 2.963 W/cm2
+  [105/133] D=800 L=1750 ROC=12000: 2.899 W/cm2
+  [106/133] D=250 L=2000 ROC=5000: 10.366 W/cm2
+  [107/133] D=250 L=2000 ROC=7500: 9.861 W/cm2
+  [108/133] D=250 L=2000 ROC=9000: 9.711 W/cm2
+  [109/133] D=250 L=2000 ROC=12000: 9.519 W/cm2
+  [110/133] D=250 L=2000 ROC=5000: 17.384 W/cm2
+  [111/133] D=250 L=2000 ROC=7500: 16.907 W/cm2
+  [112/133] D=250 L=2000 ROC=9000: 16.740 W/cm2
+  [113/133] D=250 L=2000 ROC=12000: 16.526 W/cm2
+  [114/133] D=400 L=2000 ROC=5000: 7.887 W/cm2
+  [115/133] D=400 L=2000 ROC=7500: 6.931 W/cm2
+  [116/133] D=400 L=2000 ROC=9000: 6.613 W/cm2
+  [117/133] D=400 L=2000 ROC=12000: 6.271 W/cm2
+  [118/133] D=400 L=2000 ROC=5000: 7.822 W/cm2
+  [119/133] D=400 L=2000 ROC=7500: 7.487 W/cm2
+  [120/133] D=400 L=2000 ROC=9000: 7.365 W/cm2
+  [121/133] D=400 L=2000 ROC=12000: 7.200 W/cm2
+  [122/133] D=600 L=2000 ROC=5000: 3.493 W/cm2
+  [123/133] D=600 L=2000 ROC=7500: 3.096 W/cm2
+  [124/133] D=600 L=2000 ROC=9000: 2.987 W/cm2
+  [125/133] D=600 L=2000 ROC=12000: 3.079 W/cm2
+  [126/133] D=600 L=2000 ROC=3250: 3.758 W/cm2
+  [127/133] D=600 L=2000 ROC=5000: 3.822 W/cm2
+  [128/133] D=800 L=2000 ROC=5000: 1.954 W/cm2
+  [129/133] D=800 L=2000 ROC=7500: 1.970 W/cm2
+  [130/133] D=800 L=2000 ROC=9000: 1.928 W/cm2
+  [131/133] D=800 L=2000 ROC=12000: 1.920 W/cm2
+  [132/133] D=800 L=2000 ROC=1125: 2.879 W/cm2
+  [133/133] D=800 L=2000 ROC=2000: 2.636 W/cm2
+Refinement round 2: 115 new ROC samples.
+  [1/115] D=250 L=1000 ROC=22500: 14.700 W/cm2
+  [2/115] D=250 L=1000 ROC=22500: 26.782 W/cm2
+  [3/115] D=400 L=1000 ROC=21000: 6.368 W/cm2
+  [4/115] D=400 L=1000 ROC=5750: 10.647 W/cm2
+  [5/115] D=400 L=1000 ROC=6375: 10.510 W/cm2
+  [6/115] D=600 L=1000 ROC=3625: 4.906 W/cm2
+  [7/115] D=600 L=1000 ROC=4500: 5.123 W/cm2
+  [8/115] D=600 L=1000 ROC=8250: 6.433 W/cm2
+  [9/115] D=600 L=1000 ROC=10500: 7.425 W/cm2
+  [10/115] D=800 L=1000 ROC=650: 3.864 W/cm2
+  [11/115] D=800 L=1000 ROC=700: 3.854 W/cm2
+  [12/115] D=800 L=1000 ROC=4500: 4.659 W/cm2
+  [13/115] D=800 L=1000 ROC=5500: 4.520 W/cm2
+  [14/115] D=250 L=1250 ROC=10500: 15.464 W/cm2
+  [15/115] D=250 L=1250 ROC=15000: 14.347 W/cm2
+  [16/115] D=250 L=1250 ROC=18000: 13.897 W/cm2
+  [17/115] D=250 L=1250 ROC=24000: 13.343 W/cm2
+  [18/115] D=250 L=1250 ROC=10500: 24.076 W/cm2
+  [19/115] D=250 L=1250 ROC=15000: 23.760 W/cm2
+  [20/115] D=250 L=1250 ROC=18000: 23.634 W/cm2
+  [21/115] D=250 L=1250 ROC=24000: 23.473 W/cm2
+  [22/115] D=400 L=1250 ROC=10500: 6.270 W/cm2
+  [23/115] D=400 L=1250 ROC=15000: 6.043 W/cm2
+  [24/115] D=400 L=1250 ROC=18000: 5.985 W/cm2
+  [25/115] D=400 L=1250 ROC=24000: 6.092 W/cm2
+  [26/115] D=400 L=1250 ROC=10500: 9.220 W/cm2
+  [27/115] D=400 L=1250 ROC=15000: 9.638 W/cm2
+  [28/115] D=400 L=1250 ROC=18000: 9.995 W/cm2
+  [29/115] D=400 L=1250 ROC=24000: 9.903 W/cm2
+  [30/115] D=600 L=1250 ROC=10500: 3.960 W/cm2
+  [31/115] D=600 L=1250 ROC=15000: 3.776 W/cm2
+  [32/115] D=600 L=1250 ROC=18000: 3.771 W/cm2
+  [33/115] D=600 L=1250 ROC=24000: 3.768 W/cm2
+  [34/115] D=600 L=1250 ROC=8250: 5.323 W/cm2
+  [35/115] D=600 L=1250 ROC=10500: 5.130 W/cm2
+  [36/115] D=800 L=1250 ROC=1300: 3.246 W/cm2
+  [37/115] D=800 L=1250 ROC=1750: 3.488 W/cm2
+  [38/115] D=800 L=1250 ROC=5500: 3.723 W/cm2
+  [39/115] D=800 L=1250 ROC=6750: 4.276 W/cm2
+  [40/115] D=250 L=1500 ROC=10500: 13.032 W/cm2
+  [41/115] D=250 L=1500 ROC=15000: 11.913 W/cm2
+  [42/115] D=250 L=1500 ROC=18000: 11.478 W/cm2
+  [43/115] D=250 L=1500 ROC=24000: 10.928 W/cm2
+  [44/115] D=250 L=1500 ROC=10500: 20.706 W/cm2
+  [45/115] D=250 L=1500 ROC=15000: 20.426 W/cm2
+  [46/115] D=250 L=1500 ROC=18000: 20.318 W/cm2
+  [47/115] D=250 L=1500 ROC=24000: 20.171 W/cm2
+  [48/115] D=400 L=1500 ROC=10500: 6.487 W/cm2
+  [49/115] D=400 L=1500 ROC=15000: 6.181 W/cm2
+  [50/115] D=400 L=1500 ROC=18000: 5.960 W/cm2
+  [51/115] D=400 L=1500 ROC=24000: 5.741 W/cm2
+  [52/115] D=400 L=1500 ROC=10500: 8.785 W/cm2
+  [53/115] D=400 L=1500 ROC=15000: 8.594 W/cm2
+  [54/115] D=400 L=1500 ROC=18000: 8.519 W/cm2
+  [55/115] D=400 L=1500 ROC=24000: 8.435 W/cm2
+  [56/115] D=600 L=1500 ROC=3625: 3.356 W/cm2
+  [57/115] D=600 L=1500 ROC=4500: 3.369 W/cm2
+  [58/115] D=600 L=1500 ROC=2250: 4.757 W/cm2
+  [59/115] D=600 L=1500 ROC=2875: 5.200 W/cm2
+  [60/115] D=800 L=1500 ROC=3625: 2.632 W/cm2
+  [61/115] D=800 L=1500 ROC=4500: 2.807 W/cm2
+  [62/115] D=800 L=1500 ROC=5500: 3.184 W/cm2
+  [63/115] D=800 L=1500 ROC=6750: 3.077 W/cm2
+  [64/115] D=250 L=1750 ROC=10500: 10.399 W/cm2
+  [65/115] D=250 L=1750 ROC=15000: 10.176 W/cm2
+  [66/115] D=250 L=1750 ROC=18000: 10.095 W/cm2
+  [67/115] D=250 L=1750 ROC=24000: 9.818 W/cm2
+  [68/115] D=250 L=1750 ROC=10500: 18.607 W/cm2
+  [69/115] D=250 L=1750 ROC=15000: 18.354 W/cm2
+  [70/115] D=250 L=1750 ROC=18000: 18.248 W/cm2
+  [71/115] D=250 L=1750 ROC=24000: 17.953 W/cm2
+  [72/115] D=400 L=1750 ROC=10500: 6.464 W/cm2
+  [73/115] D=400 L=1750 ROC=15000: 6.005 W/cm2
+  [74/115] D=400 L=1750 ROC=18000: 5.854 W/cm2
+  [75/115] D=400 L=1750 ROC=24000: 5.731 W/cm2
+  [76/115] D=400 L=1750 ROC=10500: 8.043 W/cm2
+  [77/115] D=400 L=1750 ROC=15000: 7.859 W/cm2
+  [78/115] D=400 L=1750 ROC=18000: 7.777 W/cm2
+  [79/115] D=400 L=1750 ROC=24000: 7.678 W/cm2
+  [80/115] D=600 L=1750 ROC=6750: 3.016 W/cm2
+  [81/115] D=600 L=1750 ROC=8250: 3.029 W/cm2
+  [82/115] D=600 L=1750 ROC=10500: 3.903 W/cm2
+  [83/115] D=600 L=1750 ROC=15000: 4.205 W/cm2
+  [84/115] D=600 L=1750 ROC=18000: 4.147 W/cm2
+  [85/115] D=600 L=1750 ROC=24000: 4.042 W/cm2
+  [86/115] D=800 L=1750 ROC=3625: 2.264 W/cm2
+  [87/115] D=800 L=1750 ROC=4500: 2.227 W/cm2
+  [88/115] D=800 L=1750 ROC=5500: 2.780 W/cm2
+  [89/115] D=800 L=1750 ROC=6750: 2.699 W/cm2
+  [90/115] D=250 L=2000 ROC=10500: 9.600 W/cm2
+  [91/115] D=250 L=2000 ROC=15000: 9.245 W/cm2
+  [92/115] D=250 L=2000 ROC=18000: 8.804 W/cm2
+  [93/115] D=250 L=2000 ROC=24000: 8.224 W/cm2
+  [94/115] D=250 L=2000 ROC=10500: 16.614 W/cm2
+  [95/115] D=250 L=2000 ROC=15000: 16.234 W/cm2
+  [96/115] D=250 L=2000 ROC=18000: 15.776 W/cm2
+  [97/115] D=250 L=2000 ROC=24000: 15.181 W/cm2
+  [98/115] D=400 L=2000 ROC=10500: 6.410 W/cm2
+  [99/115] D=400 L=2000 ROC=15000: 6.163 W/cm2
+  [100/115] D=400 L=2000 ROC=18000: 6.099 W/cm2
+  [101/115] D=400 L=2000 ROC=24000: 5.935 W/cm2
+  [102/115] D=400 L=2000 ROC=10500: 7.264 W/cm2
+  [103/115] D=400 L=2000 ROC=15000: 7.099 W/cm2
+  [104/115] D=400 L=2000 ROC=18000: 7.039 W/cm2
+  [105/115] D=400 L=2000 ROC=24000: 6.942 W/cm2
+  [106/115] D=600 L=2000 ROC=8250: 3.014 W/cm2
+  [107/115] D=600 L=2000 ROC=10500: 3.024 W/cm2
+  [108/115] D=600 L=2000 ROC=3625: 3.689 W/cm2
+  [109/115] D=600 L=2000 ROC=4500: 3.856 W/cm2
+  [110/115] D=800 L=2000 ROC=10500: 1.931 W/cm2
+  [111/115] D=800 L=2000 ROC=15000: 1.958 W/cm2
+  [112/115] D=800 L=2000 ROC=18000: 1.945 W/cm2
+  [113/115] D=800 L=2000 ROC=24000: 1.908 W/cm2
+  [114/115] D=800 L=2000 ROC=1300: 2.626 W/cm2
+  [115/115] D=800 L=2000 ROC=1750: 2.426 W/cm2
+Validation: 40 geometry groups, 80 candidates, 240 possible traces.
+  near_no_nib D=600 L=1250 ROC=24000 replicate=1: peak50=3.771, converged=False
+  near_no_nib D=600 L=1250 ROC=24000 replicate=2: peak50=3.771, converged=False
+  near_no_nib D=600 L=1250 ROC=24000 replicate=3: peak50=3.771, converged=False
+  near_no_nib D=600 L=1250 ROC=18000 replicate=1: peak50=3.773, converged=False
+  near_no_nib D=600 L=1250 ROC=18000 replicate=2: peak50=3.773, converged=False
+  near_no_nib D=600 L=1250 ROC=18000 replicate=3: peak50=3.773, converged=False
+  nib_75mm D=250 L=1000 ROC=24000 replicate=1: peak50=26.744, converged=False
+  nib_75mm D=250 L=1000 ROC=24000 replicate=2: peak50=26.744, converged=False
+  nib_75mm D=250 L=1000 ROC=24000 replicate=3: peak50=26.744, converged=False
+  nib_75mm D=250 L=1000 ROC=22500 replicate=1: peak50=26.779, converged=False
+  nib_75mm D=250 L=1000 ROC=22500 replicate=2: peak50=26.779, converged=False
+  nib_75mm D=250 L=1000 ROC=22500 replicate=3: peak50=26.779, converged=False
+  near_no_nib D=800 L=2000 ROC=24000 replicate=1: peak50=1.906, converged=False
+  near_no_nib D=800 L=2000 ROC=24000 replicate=2: peak50=1.906, converged=False
+  near_no_nib D=800 L=2000 ROC=24000 replicate=3: peak50=1.906, converged=False
+  near_no_nib D=800 L=2000 ROC=12000 replicate=1: peak50=1.920, converged=True
+  near_no_nib D=800 L=2000 ROC=12000 replicate=2: peak50=1.920, converged=True
+  near_no_nib D=800 L=2000 ROC=12000 replicate=3: peak50=1.920, converged=True
+  near_no_nib D=250 L=1000 ROC=24000 replicate=1: peak50=14.605, converged=False
+  near_no_nib D=250 L=1000 ROC=24000 replicate=2: peak50=14.605, converged=False
+  near_no_nib D=250 L=1000 ROC=24000 replicate=3: peak50=14.605, converged=False
+  near_no_nib D=250 L=1000 ROC=22500 replicate=1: peak50=14.703, converged=False
+  near_no_nib D=250 L=1000 ROC=22500 replicate=2: peak50=14.703, converged=False
+  near_no_nib D=250 L=1000 ROC=22500 replicate=3: peak50=14.703, converged=False
+  nib_75mm D=250 L=1250 ROC=24000 replicate=1: peak50=23.476, converged=False
+  nib_75mm D=250 L=1250 ROC=24000 replicate=2: peak50=23.476, converged=False
+  nib_75mm D=250 L=1250 ROC=24000 replicate=3: peak50=23.476, converged=False
+  nib_75mm D=250 L=1250 ROC=18000 replicate=1: peak50=23.637, converged=False
+  nib_75mm D=250 L=1250 ROC=18000 replicate=2: peak50=23.637, converged=False
+  nib_75mm D=250 L=1250 ROC=18000 replicate=3: peak50=23.637, converged=False
+  nib_75mm D=250 L=1500 ROC=24000 replicate=1: peak50=20.171, converged=False
+  nib_75mm D=250 L=1500 ROC=24000 replicate=2: peak50=20.171, converged=False
+  nib_75mm D=250 L=1500 ROC=24000 replicate=3: peak50=20.171, converged=False
+  nib_75mm D=250 L=1500 ROC=18000 replicate=1: peak50=20.321, converged=True
+  nib_75mm D=250 L=1500 ROC=18000 replicate=2: peak50=20.321, converged=True
+  nib_75mm D=250 L=1500 ROC=18000 replicate=3: peak50=20.321, converged=True
+  near_no_nib D=400 L=1000 ROC=24000 replicate=1: peak50=6.323, converged=False
+  near_no_nib D=400 L=1000 ROC=24000 replicate=2: peak50=6.323, converged=False
+  near_no_nib D=400 L=1000 ROC=24000 replicate=3: peak50=6.323, converged=False
+  near_no_nib D=400 L=1000 ROC=21000 replicate=1: peak50=6.369, converged=False
+  near_no_nib D=400 L=1000 ROC=21000 replicate=2: peak50=6.369, converged=False
+  near_no_nib D=400 L=1000 ROC=21000 replicate=3: peak50=6.369, converged=False
+  nib_75mm D=400 L=1500 ROC=24000 replicate=1: peak50=8.435, converged=False
+  nib_75mm D=400 L=1500 ROC=24000 replicate=2: peak50=8.435, converged=False
+  nib_75mm D=400 L=1500 ROC=24000 replicate=3: peak50=8.435, converged=False
+  nib_75mm D=400 L=1500 ROC=18000 replicate=1: peak50=8.521, converged=False
+  nib_75mm D=400 L=1500 ROC=18000 replicate=2: peak50=8.521, converged=False
+  nib_75mm D=400 L=1500 ROC=18000 replicate=3: peak50=8.521, converged=False
+  nib_75mm D=400 L=1750 ROC=24000 replicate=1: peak50=7.678, converged=False
+  nib_75mm D=400 L=1750 ROC=24000 replicate=2: peak50=7.678, converged=False
+  nib_75mm D=400 L=1750 ROC=24000 replicate=3: peak50=7.678, converged=False
+  nib_75mm D=400 L=1750 ROC=18000 replicate=1: peak50=7.775, converged=True
+  nib_75mm D=400 L=1750 ROC=18000 replicate=2: peak50=7.775, converged=True
+  nib_75mm D=400 L=1750 ROC=18000 replicate=3: peak50=7.775, converged=True
+  nib_75mm D=400 L=2000 ROC=24000 replicate=1: peak50=6.941, converged=False
+  nib_75mm D=400 L=2000 ROC=24000 replicate=2: peak50=6.941, converged=False
+  nib_75mm D=400 L=2000 ROC=24000 replicate=3: peak50=6.941, converged=False
+  nib_75mm D=400 L=2000 ROC=18000 replicate=1: peak50=7.038, converged=True
+  nib_75mm D=400 L=2000 ROC=18000 replicate=2: peak50=7.038, converged=True
+  nib_75mm D=400 L=2000 ROC=18000 replicate=3: peak50=7.038, converged=True
+  nib_75mm D=250 L=1750 ROC=24000 replicate=1: peak50=17.952, converged=False
+  nib_75mm D=250 L=1750 ROC=24000 replicate=2: peak50=17.952, converged=False
+  nib_75mm D=250 L=1750 ROC=24000 replicate=3: peak50=17.952, converged=False
+  nib_75mm D=250 L=1750 ROC=18000 replicate=1: peak50=18.247, converged=True
+  nib_75mm D=250 L=1750 ROC=18000 replicate=2: peak50=18.247, converged=True
+  nib_75mm D=250 L=1750 ROC=18000 replicate=3: peak50=18.247, converged=True
+  near_no_nib D=400 L=1750 ROC=24000 replicate=1: peak50=5.730, converged=False
+  near_no_nib D=400 L=1750 ROC=24000 replicate=2: peak50=5.730, converged=False
+  near_no_nib D=400 L=1750 ROC=24000 replicate=3: peak50=5.730, converged=False
+  near_no_nib D=400 L=1750 ROC=18000 replicate=1: peak50=5.853, converged=False
+  near_no_nib D=400 L=1750 ROC=18000 replicate=2: peak50=5.853, converged=False
+  near_no_nib D=400 L=1750 ROC=18000 replicate=3: peak50=5.853, converged=False
+  near_no_nib D=400 L=2000 ROC=24000 replicate=1: peak50=5.936, converged=False
+  near_no_nib D=400 L=2000 ROC=24000 replicate=2: peak50=5.936, converged=False
+  near_no_nib D=400 L=2000 ROC=24000 replicate=3: peak50=5.936, converged=False
+  near_no_nib D=400 L=2000 ROC=18000 replicate=1: peak50=6.099, converged=False
+  near_no_nib D=400 L=2000 ROC=18000 replicate=2: peak50=6.099, converged=False
+  near_no_nib D=400 L=2000 ROC=18000 replicate=3: peak50=6.099, converged=False
+  near_no_nib D=250 L=1750 ROC=24000 replicate=1: peak50=9.816, converged=False
+  near_no_nib D=250 L=1750 ROC=24000 replicate=2: peak50=9.816, converged=False
+  near_no_nib D=250 L=1750 ROC=24000 replicate=3: peak50=9.816, converged=False
+  near_no_nib D=250 L=1750 ROC=18000 replicate=1: peak50=10.089, converged=False
+  near_no_nib D=250 L=1750 ROC=18000 replicate=2: peak50=10.089, converged=False
+  near_no_nib D=250 L=1750 ROC=18000 replicate=3: peak50=10.089, converged=False
+  near_no_nib D=400 L=1500 ROC=24000 replicate=1: peak50=5.741, converged=False
+  near_no_nib D=400 L=1500 ROC=24000 replicate=2: peak50=5.741, converged=False
+  near_no_nib D=400 L=1500 ROC=24000 replicate=3: peak50=5.741, converged=False
+  near_no_nib D=400 L=1500 ROC=18000 replicate=1: peak50=5.958, converged=False
+  near_no_nib D=400 L=1500 ROC=18000 replicate=2: peak50=5.958, converged=False
+  near_no_nib D=400 L=1500 ROC=18000 replicate=3: peak50=5.958, converged=False
+  nib_75mm D=250 L=2000 ROC=24000 replicate=1: peak50=15.177, converged=False
+  nib_75mm D=250 L=2000 ROC=24000 replicate=2: peak50=15.177, converged=False
+  nib_75mm D=250 L=2000 ROC=24000 replicate=3: peak50=15.177, converged=False
+  nib_75mm D=250 L=2000 ROC=18000 replicate=1: peak50=15.776, converged=True
+  nib_75mm D=250 L=2000 ROC=18000 replicate=2: peak50=15.776, converged=True
+  nib_75mm D=250 L=2000 ROC=18000 replicate=3: peak50=15.776, converged=True
+  near_no_nib D=250 L=1250 ROC=24000 replicate=1: peak50=13.343, converged=False
+  near_no_nib D=250 L=1250 ROC=24000 replicate=2: peak50=13.343, converged=False
+  near_no_nib D=250 L=1250 ROC=24000 replicate=3: peak50=13.343, converged=False
+  near_no_nib D=250 L=1250 ROC=18000 replicate=1: peak50=13.900, converged=False
+  near_no_nib D=250 L=1250 ROC=18000 replicate=2: peak50=13.900, converged=False
+  near_no_nib D=250 L=1250 ROC=18000 replicate=3: peak50=13.900, converged=False
+  near_no_nib D=250 L=1500 ROC=24000 replicate=1: peak50=10.930, converged=False
+  near_no_nib D=250 L=1500 ROC=24000 replicate=2: peak50=10.930, converged=False
+  near_no_nib D=250 L=1500 ROC=24000 replicate=3: peak50=10.930, converged=False
+  near_no_nib D=250 L=1500 ROC=18000 replicate=1: peak50=11.479, converged=False
+  near_no_nib D=250 L=1500 ROC=18000 replicate=2: peak50=11.479, converged=False
+  near_no_nib D=250 L=1500 ROC=18000 replicate=3: peak50=11.479, converged=False
+  near_no_nib D=250 L=2000 ROC=24000 replicate=1: peak50=8.219, converged=False
+  near_no_nib D=250 L=2000 ROC=24000 replicate=2: peak50=8.219, converged=False
+  near_no_nib D=250 L=2000 ROC=24000 replicate=3: peak50=8.219, converged=False
+  near_no_nib D=250 L=2000 ROC=18000 replicate=1: peak50=8.803, converged=False
+  near_no_nib D=250 L=2000 ROC=18000 replicate=2: peak50=8.803, converged=False
+  near_no_nib D=250 L=2000 ROC=18000 replicate=3: peak50=8.803, converged=False
+  near_no_nib D=800 L=1750 ROC=4000 replicate=1: peak50=2.227, converged=True
+  near_no_nib D=800 L=1750 ROC=4000 replicate=2: peak50=2.227, converged=True
+  near_no_nib D=800 L=1750 ROC=4000 replicate=3: peak50=2.227, converged=True
+  near_no_nib D=800 L=1750 ROC=4500 replicate=1: peak50=2.228, converged=True
+  near_no_nib D=800 L=1750 ROC=4500 replicate=2: peak50=2.228, converged=True
+  near_no_nib D=800 L=1750 ROC=4500 replicate=3: peak50=2.228, converged=True
+  near_no_nib D=800 L=1250 ROC=1300 replicate=1: peak50=3.246, converged=True
+  near_no_nib D=800 L=1250 ROC=1300 replicate=2: peak50=3.246, converged=True
+  near_no_nib D=800 L=1250 ROC=1300 replicate=3: peak50=3.246, converged=True
+  near_no_nib D=800 L=1250 ROC=1500 replicate=1: peak50=3.248, converged=True
+  near_no_nib D=800 L=1250 ROC=1500 replicate=2: peak50=3.248, converged=True
+  near_no_nib D=800 L=1250 ROC=1500 replicate=3: peak50=3.248, converged=True
+  near_no_nib D=800 L=1000 ROC=675 replicate=1: peak50=3.851, converged=True
+  near_no_nib D=800 L=1000 ROC=675 replicate=2: peak50=3.851, converged=True
+  near_no_nib D=800 L=1000 ROC=675 replicate=3: peak50=3.851, converged=True
+  near_no_nib D=800 L=1000 ROC=700 replicate=1: peak50=3.854, converged=True
+  near_no_nib D=800 L=1000 ROC=700 replicate=2: peak50=3.854, converged=True
+  near_no_nib D=800 L=1000 ROC=700 replicate=3: peak50=3.854, converged=True
+  near_no_nib D=600 L=1500 ROC=4000 replicate=1: peak50=3.320, converged=True
+  near_no_nib D=600 L=1500 ROC=4000 replicate=2: peak50=3.320, converged=True
+  near_no_nib D=600 L=1500 ROC=4000 replicate=3: peak50=3.320, converged=True
+  near_no_nib D=600 L=1500 ROC=6000 replicate=1: peak50=3.332, converged=False
+  near_no_nib D=600 L=1500 ROC=6000 replicate=2: peak50=3.332, converged=False
+  near_no_nib D=600 L=1500 ROC=6000 replicate=3: peak50=3.332, converged=False
+  near_no_nib D=800 L=1500 ROC=4000 replicate=1: peak50=2.623, converged=True
+  near_no_nib D=800 L=1500 ROC=4000 replicate=2: peak50=2.623, converged=True
+  near_no_nib D=800 L=1500 ROC=4000 replicate=3: peak50=2.623, converged=True
+  near_no_nib D=800 L=1500 ROC=3625 replicate=1: peak50=2.633, converged=True
+  near_no_nib D=800 L=1500 ROC=3625 replicate=2: peak50=2.633, converged=True
+  near_no_nib D=800 L=1500 ROC=3625 replicate=3: peak50=2.633, converged=True
+  nib_75mm D=800 L=2000 ROC=1500 replicate=1: peak50=2.413, converged=True
+  nib_75mm D=800 L=2000 ROC=1500 replicate=2: peak50=2.413, converged=True
+  nib_75mm D=800 L=2000 ROC=1500 replicate=3: peak50=2.413, converged=True
+  nib_75mm D=800 L=2000 ROC=1750 replicate=1: peak50=2.425, converged=True
+  nib_75mm D=800 L=2000 ROC=1750 replicate=2: peak50=2.425, converged=True
+  nib_75mm D=800 L=2000 ROC=1750 replicate=3: peak50=2.425, converged=True
+  nib_75mm D=400 L=1000 ROC=6375 replicate=1: peak50=10.506, converged=False
+  nib_75mm D=400 L=1000 ROC=6375 replicate=2: peak50=10.506, converged=False
+  nib_75mm D=400 L=1000 ROC=6375 replicate=3: peak50=10.506, converged=False
+  nib_75mm D=400 L=1000 ROC=6000 replicate=1: peak50=10.583, converged=False
+  nib_75mm D=400 L=1000 ROC=6000 replicate=2: peak50=10.583, converged=False
+  nib_75mm D=400 L=1000 ROC=6000 replicate=3: peak50=10.583, converged=False
+  near_no_nib D=600 L=1000 ROC=4000 replicate=1: peak50=4.864, converged=False
+  near_no_nib D=600 L=1000 ROC=4000 replicate=2: peak50=4.864, converged=False
+  near_no_nib D=600 L=1000 ROC=4000 replicate=3: peak50=4.864, converged=False
+  near_no_nib D=600 L=1000 ROC=3625 replicate=1: peak50=4.908, converged=False
+  near_no_nib D=600 L=1000 ROC=3625 replicate=2: peak50=4.908, converged=FalseFixed guide=100 mm, frequency=28 GHz; 472 existing metrics, 59 initial ROC samples.
+Validation plan: 40 groups, 80 candidates x 3 repeats. Plans saved under /home/gabrielblackett/dummy_load/generated_data/zemax/design_space_100mm/adaptive_roc_search.
+Validation: 40 geometry groups, 80 candidates, 240 possible traces.
+  nib_75mm D=800 L=1750 ROC=6000 replicate=1: peak50=2.738, converged=True
+  nib_75mm D=800 L=1750 ROC=6000 replicate=2: peak50=2.738, converged=True
+  nib_75mm D=800 L=1750 ROC=6000 replicate=3: peak50=2.738, converged=True
+  nib_75mm D=800 L=1250 ROC=6000 replicate=1: peak50=3.668, converged=True
+  nib_75mm D=800 L=1250 ROC=6000 replicate=2: peak50=3.668, converged=True
+  nib_75mm D=800 L=1250 ROC=6000 replicate=3: peak50=3.668, converged=True
+  nib_75mm D=800 L=1250 ROC=5500 replicate=1: peak50=3.724, converged=True
+  nib_75mm D=800 L=1250 ROC=5500 replicate=2: peak50=3.724, converged=True
+  nib_75mm D=800 L=1250 ROC=5500 replicate=3: peak50=3.724, converged=True
+  nib_75mm D=800 L=1000 ROC=5500 replicate=1: peak50=4.519, converged=True
+  nib_75mm D=800 L=1000 ROC=5500 replicate=2: peak50=4.519, converged=True
+  nib_75mm D=800 L=1000 ROC=5500 replicate=3: peak50=4.519, converged=True
+  nib_75mm D=800 L=1000 ROC=5000 replicate=1: peak50=4.598, converged=True
+  nib_75mm D=800 L=1000 ROC=5000 replicate=2: peak50=4.598, converged=True
+  nib_75mm D=800 L=1000 ROC=5000 replicate=3: peak50=4.598, converged=True
+  nib_75mm D=800 L=1500 ROC=6750 replicate=1: peak50=3.079, converged=True
+  nib_75mm D=800 L=1500 ROC=6750 replicate=2: peak50=3.079, converged=True
+  nib_75mm D=800 L=1500 ROC=6750 replicate=3: peak50=3.079, converged=True
+  nib_75mm D=800 L=1500 ROC=6000 replicate=1: peak50=3.138, converged=True
+  nib_75mm D=800 L=1500 ROC=6000 replicate=2: peak50=3.138, converged=True
+  nib_75mm D=800 L=1500 ROC=6000 replicate=3: peak50=3.138, converged=True
+  nib_75mm D=600 L=2000 ROC=4000 replicate=1: peak50=3.613, converged=True
+  nib_75mm D=600 L=2000 ROC=4000 replicate=2: peak50=3.613, converged=True
+  nib_75mm D=600 L=2000 ROC=4000 replicate=3: peak50=3.613, converged=True
+  nib_75mm D=600 L=2000 ROC=3625 replicate=1: peak50=3.689, converged=True
+  nib_75mm D=600 L=2000 ROC=3625 replicate=2: peak50=3.689, converged=True
+  nib_75mm D=600 L=2000 ROC=3625 replicate=3: peak50=3.689, converged=True
+  nib_75mm D=600 L=1250 ROC=10500 replicate=1: peak50=5.128, converged=False
+  nib_75mm D=600 L=1250 ROC=10500 replicate=2: peak50=5.128, converged=False
+  nib_75mm D=600 L=1250 ROC=10500 replicate=3: peak50=5.128, converged=False
+  nib_75mm D=600 L=1250 ROC=9000 replicate=1: peak50=5.252, converged=True
+  nib_75mm D=600 L=1250 ROC=9000 replicate=2: peak50=5.252, converged=True
+  nib_75mm D=600 L=1250 ROC=9000 replicate=3: peak50=5.252, converged=True
+Only repeat-stable, interior minima should be treated as selected designs.

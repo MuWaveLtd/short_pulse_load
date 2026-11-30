@@ -1,0 +1,27 @@
+frequency 28 GHz -> wavelength 10.7069 mm in wave #1; lens units: Millimeters
+waist 31.500 mm, Rayleigh range (source Position) 291.14 mm
+launched beam: waist 31.50 mm (want 31.50); divergence 0.1082 rad (want 0.1082)
+batch 1: 200000 rays; peak wall bin (np.int64(1), np.int64(118)) has 42 hits (error ~15%)
+batch 2: 400000 rays; peak wall bin (np.int64(1), np.int64(118)) has 84 hits (error ~11%)
+batch 3: 600000 rays; peak wall bin (np.int64(1), np.int64(118)) has 126 hits (error ~9%)
+batch 4: 800000 rays; peak wall bin (np.int64(1), np.int64(118)) has 168 hits (error ~8%)
+batch 5: 1000000 rays; peak wall bin (np.int64(1), np.int64(118)) has 210 hits (error ~7%)
+batch 6: 1200000 rays; peak wall bin (np.int64(1), np.int64(118)) has 252 hits (error ~6%)
+batch 7: 1400000 rays; peak wall bin (np.int64(1), np.int64(118)) has 294 hits (error ~6%)
+batch 8: 1600000 rays; peak wall bin (np.int64(1), np.int64(118)) has 336 hits (error ~5%)
+batch 9: 1800000 rays; peak wall bin (np.int64(1), np.int64(118)) has 378 hits (error ~5%)
+batch 10: 2000000 rays; peak wall bin (np.int64(1), np.int64(118)) has 420 hits (error ~5%)
+
+rays used: 2000000; input power used for source-weight normalization: 100000 W
+           bore: 6553900 hits; incident ray-weight sum 327.695 kW
+          front: 2818340 hits; incident ray-weight sum 140.917 kW
+           rear: 241420 hits; incident ray-weight sum 12.071 kW
+         mirror: 2913360 hits; incident ray-weight sum 145.668 kW
+            nib: 1662040 hits; incident ray-weight sum 83.102 kW
+  returned_port: 1997290 exits; weighted ray power 99.865 kW
+returned guide: 1423700 exits; weighted ray power 71.185 kW
+rays reaching 128-segment cap: 2710; their weighted ray power sum: 0.136 kW
+Surface sums count each encounter independently; no surface coefficients or losses are applied.
+normalized per-hit records saved: 16186350; one unit of power_fraction is the full launch power
+peak single-interaction wall density: 9.621 W/cm2
+peak angle-averaged bore hit density: 19.056 W/cm2; angular max: 28.863 W/cm2

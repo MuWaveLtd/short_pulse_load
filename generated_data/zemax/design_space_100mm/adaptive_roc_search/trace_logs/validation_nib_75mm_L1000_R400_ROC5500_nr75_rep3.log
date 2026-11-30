@@ -1,0 +1,27 @@
+*** FRU__delta_init(): Attempt to start when running!
+frequency 28 GHz -> wavelength 10.7069 mm in wave #1; lens units: Millimeters
+waist 31.500 mm, Rayleigh range (source Position) 291.14 mm
+launched beam: waist 31.50 mm (want 31.50); divergence 0.1082 rad (want 0.1082)
+batch 1: 200000 rays; peak wall bin (np.int64(223), np.int64(50)) has 48 hits (error ~14%)
+batch 2: 400000 rays; peak wall bin (np.int64(223), np.int64(50)) has 96 hits (error ~10%)
+batch 3: 600000 rays; peak wall bin (np.int64(223), np.int64(50)) has 144 hits (error ~8%)
+batch 4: 800000 rays; peak wall bin (np.int64(223), np.int64(50)) has 192 hits (error ~7%)
+batch 5: 1000000 rays; peak wall bin (np.int64(223), np.int64(50)) has 240 hits (error ~6%)
+batch 6: 1200000 rays; peak wall bin (np.int64(223), np.int64(50)) has 288 hits (error ~6%)
+batch 7: 1400000 rays; peak wall bin (np.int64(223), np.int64(50)) has 336 hits (error ~5%)
+batch 8: 1600000 rays; peak wall bin (np.int64(223), np.int64(50)) has 384 hits (error ~5%)
+batch 9: 1800000 rays; peak wall bin (np.int64(223), np.int64(50)) has 432 hits (error ~5%)
+
+rays used: 1800000; input power used for source-weight normalization: 100000 W
+           bore: 7650585 hits; incident ray-weight sum 425.033 kW
+          front: 10571508 hits; incident ray-weight sum 587.306 kW
+           rear: 324531 hits; incident ray-weight sum 18.030 kW
+         mirror: 9385308 hits; incident ray-weight sum 521.406 kW
+            nib: 2660301 hits; incident ray-weight sum 147.794 kW
+  returned_port: 1797030 exits; weighted ray power 99.835 kW
+returned guide: 1201716 exits; weighted ray power 66.762 kW
+rays reaching 128-segment cap: 2970; their weighted ray power sum: 0.165 kW
+Surface sums count each encounter independently; no surface coefficients or losses are applied.
+normalized per-hit records saved: 32389263; one unit of power_fraction is the full launch power
+peak single-interaction wall density: 6.782 W/cm2
+peak angle-averaged bore hit density: 19.149 W/cm2; angular max: 32.552 W/cm2

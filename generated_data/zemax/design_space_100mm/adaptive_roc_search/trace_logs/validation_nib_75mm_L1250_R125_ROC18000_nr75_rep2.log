@@ -1,0 +1,28 @@
+frequency 28 GHz -> wavelength 10.7069 mm in wave #1; lens units: Millimeters
+waist 31.500 mm, Rayleigh range (source Position) 291.14 mm
+launched beam: waist 31.50 mm (want 31.50); divergence 0.1082 rad (want 0.1082)
+batch 1: 200000 rays; peak wall bin (np.int64(212), np.int64(87)) has 29 hits (error ~19%)
+batch 2: 400000 rays; peak wall bin (np.int64(212), np.int64(87)) has 58 hits (error ~13%)
+batch 3: 600000 rays; peak wall bin (np.int64(212), np.int64(87)) has 87 hits (error ~11%)
+batch 4: 800000 rays; peak wall bin (np.int64(212), np.int64(87)) has 116 hits (error ~9%)
+batch 5: 1000000 rays; peak wall bin (np.int64(212), np.int64(87)) has 145 hits (error ~8%)
+batch 6: 1200000 rays; peak wall bin (np.int64(212), np.int64(87)) has 174 hits (error ~8%)
+batch 7: 1400000 rays; peak wall bin (np.int64(212), np.int64(87)) has 203 hits (error ~7%)
+batch 8: 1600000 rays; peak wall bin (np.int64(212), np.int64(87)) has 232 hits (error ~7%)
+batch 9: 1800000 rays; peak wall bin (np.int64(212), np.int64(87)) has 261 hits (error ~6%)
+batch 10: 2000000 rays; peak wall bin (np.int64(212), np.int64(87)) has 290 hits (error ~6%)
+
+rays used: 2000000; input power used for source-weight normalization: 100000 W
+           bore: 3705310 hits; incident ray-weight sum 185.266 kW
+          front: 926090 hits; incident ray-weight sum 46.305 kW
+           rear: 284110 hits; incident ray-weight sum 14.206 kW
+         mirror: 1075830 hits; incident ray-weight sum 53.792 kW
+            nib: 1565930 hits; incident ray-weight sum 78.297 kW
+  returned_port: 1999580 exits; weighted ray power 99.979 kW
+returned guide: 1439830 exits; weighted ray power 71.992 kW
+rays reaching 128-segment cap: 420; their weighted ray power sum: 0.021 kW
+Surface sums count each encounter independently; no surface coefficients or losses are applied.
+normalized per-hit records saved: 9556850; one unit of power_fraction is the full launch power
+peak single-interaction wall density: 31.673 W/cm2
+peak angle-averaged bore hit density: 37.318 W/cm2; angular max: 51.029 W/cm2
+WARNING: peak wall bin not converged (error ~6%); raise --rays or --max-batches.
